@@ -8,6 +8,8 @@ AI Project Center finds your AI coding projects across Windows folders, saves a 
 - **Protect:** save snapshots and restore them anytime. Recovery is always free.
 - **Clean up safely:** build output, dependencies and caches go to a quarantine you can undo first. Source files and Git data are never touched.
 
+![When Claude Code starts working, AI Project Center saves a snapshot first](https://ai-project-center.pages.dev/screens/auto-snapshot.gif)
+
 Runs entirely on your PC. Your projects, snapshots and code are never uploaded, and the free app needs no account.
 
 ## Download
